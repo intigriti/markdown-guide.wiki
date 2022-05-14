@@ -6,18 +6,22 @@
 Make sure you restarted Firefox or Thunderbird, and either restarted Chrome/Safari/Opera or reloaded your webmail page.
 
 
+
+
+
+
 ### No syntax highlighting
 
 Switch your "Syntax Highlighting CSS" theme in the MDH Options.
 
-![syntax highlighting theme change](images/syntax-highlighting-theme-switch.png)
+![syntax-highlighting-theme-switch](https://user-images.githubusercontent.com/44146436/168443098-7714d9d6-9649-4ccf-aa70-b50d59b48781.png)
 
 
 ### Getting the latest Primary Styling CSS
 
 MDH doesn't automatically update your Primary Styling CSS if the default changes ([issue #48](https://github.com/adam-p/markdown-here/issues/48)), so you'll need to manually reset it.
 
-![primary styling css reset](images/primary-styling-css-reset.png)
+![primary-styling-css-reset](https://user-images.githubusercontent.com/44146436/168443097-753c62a2-fa4b-4cf2-847c-109b940c51ce.png)
 
 
 ### Signature getting rendered
@@ -31,7 +35,7 @@ See the [Tips and Tricks entry](Tips-and-Tricks#using-email-signatures).
 
 #### Chrome
 
-![copy html in Chrome](images/copyhtml-chrome.gif)
+![copyhtml-chrome](https://user-images.githubusercontent.com/44146436/168443095-bd7ca5b6-72b3-4732-9c1e-3f72417b21b4.gif)
 
 #### Firefox
 
@@ -41,4 +45,4 @@ See the [Tips and Tricks entry](Tips-and-Tricks#using-email-signatures).
 
 #### Chrome
 
-![inspect background scripts in Chrome](images/chrome-dev-background.gif)
+![chrome-dev-background](https://user-images.githubusercontent.com/44146436/168443092-d330a2ec-9217-43a1-afca-6a0a5b24bd71.gif)

@@ -164,12 +164,6 @@ Some text to show that the reference links can follow later.
 
 Code blocks are part of the Markdown spec, but syntax highlighting isn't. However, many renderers -- like Intigriti's -- support syntax highlighting. To see the complete list of supported languages, and how to write the language names, see the [highlight.js demo page](http://softwaremaniacs.org/media/soft/highlight/test.html).
 
-```no-highlight
-Inline `code` has `back-ticks around` it.
-```
-
-Inline `code` has `back-ticks around` it.
-
 Blocks of code are either fenced by lines with three back-ticks <code>```</code>, or are indented with four spaces. I recommend only using the fenced code blocks -- they're easier and only they support syntax highlighting.
 
 <pre lang="no-highlight"><code>```javascript

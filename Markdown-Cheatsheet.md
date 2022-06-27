@@ -1,4 +1,4 @@
-This is intended as a quick reference and showcase. For more complete info, see [John Gruber's original spec](http://daringfireball.net/projects/markdown/).
+This is intended as a quick reference and showcase. For more complete info, see [John Gruber's original spec](https://daringfireball.net/projects/markdown/syntax).
 
 ##### Table of Contents
 [Headers](#headers)  

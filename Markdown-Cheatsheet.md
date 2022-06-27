@@ -164,7 +164,7 @@ Some text to show that the reference links can follow later.
 
 Code blocks are part of the Markdown spec, but syntax highlighting isn't. However, many renderers -- like Intigriti's -- support syntax highlighting. To see the complete list of supported languages, and how to write the language names, see the [highlight.js demo page](http://softwaremaniacs.org/media/soft/highlight/test.html).
 
-Blocks of code are either fenced by lines with three back-ticks <code>```</code>, or are indented with four spaces. I recommend only using the fenced code blocks -- they're easier and only they support syntax highlighting.
+Blocks of code are either fenced by lines with three back-ticks <code>```</code>, or are indented with four spaces. It is recommended to only use the fenced code blocks -- they're easier and only they support syntax highlighting.
 
 <pre lang="no-highlight"><code>```javascript
 var s = "JavaScript syntax highlighting";
@@ -287,7 +287,7 @@ Underscores
 
 ## Line Breaks
 
-My basic recommendation for learning how line breaks work is to experiment and discover -- hit &lt;Enter&gt; once (i.e., insert one newline), then hit it twice (i.e., insert two newlines), see what happens. You'll soon learn to get what you want. "Markdown Toggle" is your friend. 
+The recommendation for learning how line breaks work is to experiment and discover -- hit &lt;Enter&gt; once (i.e., insert one newline), then hit it twice (i.e., insert two newlines), see what happens.
 
 Here are some things to try out:
 
